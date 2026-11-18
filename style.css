@@ -181,7 +181,75 @@ h1 {
   height: auto;
  
 }
+.tabs__text {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    line-height: 1.5;
+}
 
+.tabs__checkbox {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+}
+
+.tabs__description {
+    width: 100%;
+    max-height: 90px;
+    overflow: hidden;
+}
+.p1 + .p2 {
+    margin-top: 20px;
+}
+
+
+.tabs__read-more {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 16px;
+    cursor: pointer;
+    font-weight: 700;
+}
+
+.tabs__arrows {
+    position: relative;
+    display: inline-block;
+    width: 12px;
+    height: 16px;
+    flex-shrink: 0;
+}
+
+.tabs__arrows::before,
+.tabs__arrows::after {
+    content: "";
+    position: absolute;
+    left: 3px;
+    width: 6px;
+    height: 6px;
+    border-right: 2px solid #41f6d7;
+    border-bottom: 2px solid #41f6d7;
+    transform: rotate(45deg);
+}
+
+.tabs__arrows::before {
+    top: 0;
+}
+
+.tabs__arrows::after {
+    top: 6px;
+} 
+.tabs__checkbox:checked ~ .tabs__description {
+    max-height: none;
+    overflow: visible;
+}
+
+.tabs__checkbox:focus-visible ~ .tabs__read-more {
+    outline: 2px solid #41f6d7;
+    outline-offset: 4px;
+}
 @media (min-width: 768px) {
   .chat,
   .call,

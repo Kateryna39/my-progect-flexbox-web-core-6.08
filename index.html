@@ -47,58 +47,68 @@
           </button>
         </div>
       </div>
-       <div class="tabs">
-        <input type="radio" name="tabs" id="tab-1" class="tabs__input" checked>
-        <input type="radio" name="tabs" id="tab-2" class="tabs__input">
-             <input type="radio" name="tabs" id="tab-3" class="tabs__input">
-             <input type="radio" name="tabs" id="tab-4" class="tabs__input">
- <nav class="tabs__navigation" aria-label="Услуги">
-  <label for="tab-1" class="tabs__label">
-                Ремонтируемые устройства
-            </label>
-<label for="tab-2" class="tabs__label">
-  Дополнительные услуги
-</label>
-<label for="tab-3" class="tabs__label">
-  Цены на услуги
-</label>
-<label for="tab-4" class="tabs__label">
-  Специвльные цены
-</label>
-</nav>
- <section class="tabs__content tabs__content--first">
-  <div class="tabs__layout">
-    <div class="tabs__text">
-      <p>
-        Мы являемся авторизованным сервисным центром
-        по ремонту техники Dell. Только у нас вы можете
-        отремонтировать свой ноутбук Dell с официальной
-        гарантией производителя.
-      </p>
-    </div>
- <img class="tabs__image"
-      src="./Picture.svg"
-      alt="Сервисный центр"
-    >
-  </div>
-</section>
+      <div class="tabs">
+        <input
+          type="radio"
+          name="tabs"
+          id="tab-1"
+          class="tabs__input"
+          checked
+        />
+        <input type="radio" name="tabs" id="tab-2" class="tabs__input" />
+        <input type="radio" name="tabs" id="tab-3" class="tabs__input" />
+        <input type="radio" name="tabs" id="tab-4" class="tabs__input" />
+        <nav class="tabs__navigation" aria-label="Услуги">
+          <label for="tab-1" class="tabs__label">
+            Ремонтируемые устройства
+          </label>
+          <label for="tab-2" class="tabs__label"> Дополнительные услуги </label>
+          <label for="tab-3" class="tabs__label"> Цены на услуги </label>
+          <label for="tab-4" class="tabs__label"> Специвльные цены </label>
+        </nav>
+        <section class="tabs__content tabs__content--first">
+          <div class="tabs__layout">
+            <div class="tabs__text">
+              <input type="checkbox" id="read-more-1" class="tabs__checkbox" />
+
+              <div class="tabs__description">
+                <p class="p1">
+                  Мы являемся авторизованным сервисным центром по ремонту
+                  техники Dell. Только у нас вы можете отремонтировать свой
+                  ноутбук Dell с официальной гарантией производителя.
+                </p>
+                <p class="p2">
+                  Мы успешно работаем с 1992 года и заслужили репутацию
+                  надежного партнера .
+                </p>
+                <p class="p3">
+                  Мы гордимся тем, что к нам обращаются по рекомендациям и, в
+                  свою очередь, советуют нас родным и близким.
+                </p>
+              </div>
+
+              <label for="read-more-1" class="tabs__read-more">
+                <span class="tabs__arrows" aria-hidden="true"></span>
+                Читать далее
+              </label>
+            </div>
+            <img
+              class="tabs__image"
+              src="./Picture.svg"
+              alt="Сервисный центр"
+            />
+          </div>
         </section>
- <section class="tabs__content tabs__content--second">
-           <p>
-                Здесь будет информация о дополнительных услугах.
-            </p>
-               </section>
-               <section class="tabs__content tabs__content--third">
-    <p>Здесь будет информация о ценах на услуги.</p>
-</section>
-<section class="tabs__content tabs__content--fourth">
-    <p>Здесь будет информация о специальных ценах.</p>
-</section>
-
-
-
-       </div>
-
+        <section class="tabs__content tabs__content--second">
+          <p>Здесь будет информация о дополнительных услугах.</p>
+        </section>
+        <section class="tabs__content tabs__content--third">
+          <p>Здесь будет информация о ценах на услуги.</p>
+        </section>
+        <section class="tabs__content tabs__content--fourth">
+          <p>Здесь будет информация о специальных ценах.</p>
+        </section>
+      </div>
     </main>
   </body>
 </html>
