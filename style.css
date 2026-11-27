@@ -159,12 +159,8 @@ h1 {
 #tab-1:checked ~ .tabs__navigation label[for="tab-1"],
 #tab-2:checked ~ .tabs__navigation label[for="tab-2"],
 #tab-3:checked ~ .tabs__navigation label[for="tab-3"],
-#tab-4:checked
-  ~ .tabs__navigation
-  label[for="tab-4"]
-  #tab-5:checked
-  ~ .tabs__navigation
-  label[for="tab-5"] {
+#tab-4:checked ~ .tabs__navigation label[for="tab-4"],
+#tab-5:checked ~ .tabs__navigation label[for="tab-5"] {
   background-color: white;
   border: 2px solid #b8ffec;
   border-radius: 6px;
