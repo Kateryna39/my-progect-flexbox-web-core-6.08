@@ -160,7 +160,9 @@ h1 {
 #tab-2:checked ~ .tabs__navigation label[for="tab-2"],
 #tab-3:checked ~ .tabs__navigation label[for="tab-3"],
 #tab-4:checked ~ .tabs__navigation label[for="tab-4"],
-#tab-5:checked ~ .tabs__navigation label[for="tab-5"] {
+#tab-5:checked ~ .tabs__navigation label[for="tab-5"],
+#tab-6:checked ~ .tabs__navigation label[for="tab-6"],
+#tab-7:checked ~ .tabs__navigation label[for="tab-7"] {
   background-color: white;
   border: 2px solid #b8ffec;
   border-radius: 6px;
@@ -372,5 +374,9 @@ h1 {
 
   .text-desktop {
     display: block;
+  }
+  .tabs__navigation {
+     overflow-x: none;
+     flex-wrap: wrap;
   }
 }
